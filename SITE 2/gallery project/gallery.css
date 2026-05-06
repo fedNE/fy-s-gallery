@@ -1,0 +1,122 @@
+body {
+    background-image: url("inverted-image.png"); 
+    background-repeat: no-repeat; 
+    background-position: center center; 
+    background-attachment: fixed; 
+    background-size: cover; 
+   
+}
+
+h1 {
+    font-family: Actay Condensed;
+
+}
+.header {
+    background-color: #cccccc;
+    text-align: center;
+    width: 100%;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 10px;
+}
+
+.gallery{
+    text-align: center;
+    background-color: #e1e1e1;
+    width: 200px;
+    border-radius: 10px;
+    margin: 0 auto;
+    gap: 40px;
+    row-gap: 40px;
+
+    
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    column-gap: 1px;
+    
+}
+
+
+.n1 {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.n1 img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top:5px;
+    
+}
+
+
+.n2 img {
+    width: 420px;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-left: 5px;
+    margin-right: 5px;
+    
+}
+
+.n3 {
+    display: flex;
+    flex-direction: column;
+}
+    
+.n3 img {
+    object-fit: cover;
+    border-radius: 20px;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 5px;
+    
+}
+
+#hate{
+    width: 350px;
+    height: 320px;
+    object-fit: cover;
+
+}
+
+#feel{
+    width: 250px;
+    height: 320px;
+    object-fit: cover;
+}
+
+.foto:hover {
+    transform:scale(1.1);    
+    transition-property: transform;
+    box-shadow: 0 10px 20px #424242;
+    transition-delay: 40ms;    
+}
+
+.n4 {
+    display: flex;
+    flex-direction: column;
+}
+
+.n4 img {
+    object-fit: cover;
+    border-radius: 20px;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 5px;
+}
+
+#im {
+    width: 350px;
+    height: 320px;
+    margin-left:-95px ;
+
+}
